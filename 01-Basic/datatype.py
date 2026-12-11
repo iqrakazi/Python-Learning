@@ -1,0 +1,10 @@
+name="Iqra"
+age=19
+branch="CSE-AIML"
+percentage=8.2
+is_student=True
+print(type(name))
+print(type(age))
+print(type(branch))
+print(type(percentage))
+print(type(is_student))
