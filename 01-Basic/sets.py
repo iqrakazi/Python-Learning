@@ -24,7 +24,7 @@ print(len(fruits))
 subjects = {"Python", "Maths", "DBMS"}
 for subject in subjects:
     print(subject)
-
+    
 # 7.Set operations
 A = {1, 2, 3}
 B = {3, 4, 5}
