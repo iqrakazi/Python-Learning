@@ -41,7 +41,7 @@ colors = ("Red", "Green", "Blue")
 a, b, c = colors
 print("Second Color:", b)
 
-#10.tuple practice
+# 10.tuple practice
 student = ("Iqra",19,"CSE & AIML")
 name,age,branch = student
 print("Name:",name)
