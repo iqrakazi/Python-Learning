@@ -8,3 +8,4 @@ print("Pi Value: ",math.pi)
 # 02-Random Module
 import random
 print("Random No.: ",random.randint(1,10))
+print("Random No.: ",random.randint(1,20))
